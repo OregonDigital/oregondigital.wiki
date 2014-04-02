@@ -21,3 +21,6 @@ Now add an institutional affiliation to the collection.  Currently, institutions
 [5] pry(main)> col.institution = uo
 => #<OregonDigital::ControlledVocabularies::Organization:0x7135d2e(default)>
 ```
+
+
+[Something about how to create a custom collection page should go here.]
