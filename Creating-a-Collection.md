@@ -13,4 +13,11 @@ Start with the console (`rails c`):
 => true
 ```
 
-(I removed lots of wonderful debug messages above, but the end results will be the same)
+Now add an institutional affiliation to the collection.  Currently, institutions are "Oregon_State_University" and "University_of_Oregon". These are DBpedia terms (see: OregonDigital::ControlledVocabularies::Organization).
+
+```ruby
+[4] pry(main)> uo = OregonDigital::ControlledVocabularies::Organization.new("University_of_Oregon")
+=> #<OregonDigital::ControlledVocabularies::Organization:0x7135d2e(default)>
+[5] pry(main)> col.institution = uo
+=> #<OregonDigital::ControlledVocabularies::Organization:0x7135d2e(default)>
+```
