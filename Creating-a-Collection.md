@@ -22,5 +22,18 @@ Now add an institutional affiliation to the collection.  Currently, institutions
 => #<OregonDigital::ControlledVocabularies::Organization:0x7135d2e(default)>
 ```
 
+## Custom Set Pages
 
-[Something about how to create a custom collection page should go here.]
+Custom set pages are stored in a separate Git repository at https://github.com/OregonDigital/oregon-digital-set-content
+
+These files are pulled into the Hydra repository via a command-line rake task: `rake sets:content:sync` that clones the set content repo and creates symlinks under /app/views/sets for each of the folders.
+
+The folder name should match the collection PID (minus 'oregondigital:').
+
+Facets are automatically displayed on all pages.
+
+Images, Javascript and stylesheets are stored in type-specific folders under `/assets`.
+
+Rails pages and partials are stored under `/content`. index.html.erb will render at '''/sets/[set_name]'''  Other pages, such as Related: related.html.erb will render at '''/sets/page/related'''
+
+Multiple pages under one set can be created. A list of links to available pages can be stored in the partial: `_pages.html.erb` If this file exists for a given set it will be automatically displayed. External links can also be included here.
