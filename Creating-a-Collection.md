@@ -34,6 +34,6 @@ Facets are automatically displayed on all pages.
 
 Images, Javascript and stylesheets are stored in type-specific folders under `/assets`.
 
-Rails pages and partials are stored under `/content`. index.html.erb will render at '''/sets/[set_name]'''  Other pages, such as Related: related.html.erb will render at '''/sets/page/related'''
+Rails view pages and partials are stored under `/content`. index.html.erb will render at **/sets/[set_name]**  Other pages, such as Related: related.html.erb will render at **/sets/page/related**
 
 Multiple pages under one set can be created. A list of links to available pages can be stored in the partial: `_pages.html.erb` If this file exists for a given set it will be automatically displayed. External links can also be included here.
