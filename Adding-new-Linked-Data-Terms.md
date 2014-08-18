@@ -14,6 +14,7 @@
 * Incorporate in Ingest Form 
 * _Make terms resolvable [Future]_
 * Update Data Dictionary and Model Documentation
+* Add to Advanced Search (optional)
 * Map to Dublin Core for OAI-PMH
 
 ### Identify Candidate Terms for adding to Opaque Namespace
