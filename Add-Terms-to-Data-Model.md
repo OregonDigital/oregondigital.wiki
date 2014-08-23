@@ -1,0 +1,1 @@
+[https://github.com/OregonDigital/oregondigital/blob/master/app/models/datastream/oregon_rdf.rb](Oregon Digital Model)
