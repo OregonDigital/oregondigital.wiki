@@ -1,0 +1,1 @@
+[Ingest Form map](https://github.com/OregonDigital/oregondigital/blob/feature/additionalPredicates/config/initializers/ingest_form_map.rb)
