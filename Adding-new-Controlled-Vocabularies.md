@@ -1,0 +1,1 @@
+[Controlled Vocabs in RDF](http://www.slideshare.net/tjohnson_osu/document-30359337)
