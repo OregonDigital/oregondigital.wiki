@@ -26,13 +26,16 @@ Now add an institutional affiliation to the collection.  Currently, institutions
 
 Custom set pages are stored in a separate Git repository at https://github.com/OregonDigital/oregon-digital-set-content
 
-These files are pulled into the Hydra repository via a command-line rake task: `rake sets:content:sync` that clones the set content repo and creates symlinks under /app/views/sets for each of the folders.
+These files are pulled into the Hydra repository via a command-line rake task: `rake sets:content:sync` that clones the set content repo and creates symlinks under /app/views/sets for each of the folders.  To test a specific branch of the `oregon-digital-set-content` repository, you can set an environment variable, "BRANCH": `rake sets:content:sync BRANCH=feature/new-set-content`.
 
 The folder name should match the collection PID (minus 'oregondigital:').
 
 Facets are automatically displayed on all pages.
 
-Images, Javascript and stylesheets are stored in type-specific folders under `/assets`.
+Images, Javascript and stylesheets are stored in type-specific folders under `/assets`:
+- `assets/images`
+- `assets/javascripts`
+- `assets/stylesheets`
 
 Rails view pages and partials are stored under `/content`. index.html.erb will render at **/sets/[set_name]**  Other pages, such as Related: related.html.erb will render at **/sets/page/related**
 
