@@ -4,11 +4,20 @@ Follow principles and steps for [OpaqueNamespace](https://github.com/OregonDigit
 
 ## Add to configuration
 
-## Add to model
 
+### Run Rake task
+`rake gen_vocabs`
 
+## Add to class to model
+For properties with controlled vocabularies, add :class_name to property in Oregon [Oregon Datastream model](https://github.com/OregonDigital/oregondigital/blob/master/app/models/datastream/oregon_rdf.rb)
 
-### Background Information
+```RUBY
+  property :rights, :predicate => RDF::DC.rights, :class_name => OregonDigital::ControlledVocabularies::RightsStatement do |index|
+    index.as :displayable
+  end
+```
+
+## Background Information
 [Controlled Vocabs in RDF](http://www.slideshare.net/tjohnson_osu/document-30359337)
 
 [T Johnson Gist](https://gist.github.com/no-reply/7803282)
