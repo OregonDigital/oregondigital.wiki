@@ -2,14 +2,20 @@
 
 Follow principles and steps for [OpaqueNamespace](https://github.com/OregonDigital/opaque_ns/wiki)
 
+Use Oregon Digital Git Best Practices.
+
 ## Add to configuration / initializer
 
-Use Oregon Digital Git Best
+[Configure controlled vocabularies](https://github.com/OregonDigital/oregondigital/tree/master/config/initializers/controlled_vocabularies.rb)
 
-### Run Rake task
-`rake gen_vocabs`
+## Run rake tast
 
-Rake task will automatically create files in [Oregon Digital vocabularies](https://github.com/OregonDigital/oregondigital/tree/master/lib/oregon_digital/vocabularies)
+`gen_vocab`
+
+Rake task loads vocabularies
+
+## Add / Modify class
+[Oregon Digital vocabularies](https://github.com/OregonDigital/oregondigital/tree/master/lib/oregon_digital/vocabularies)
 
 ## Add to class to model
 
