@@ -9,7 +9,8 @@ Use Oregon Digital Git Best Practices.
 [Configure controlled vocabularies](https://github.com/OregonDigital/oregondigital/tree/master/config/initializers/controlled_vocabularies.rb)
 
 When `strict => true`, a local copy is generated.
-Fectch
+
+Fetch
 
 ## Run rake tast
 
