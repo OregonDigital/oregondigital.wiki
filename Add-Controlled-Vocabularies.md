@@ -8,6 +8,9 @@ Use Oregon Digital Git Best Practices.
 
 [Configure controlled vocabularies](https://github.com/OregonDigital/oregondigital/tree/master/config/initializers/controlled_vocabularies.rb)
 
+When `strict => true`, a local copy is generated.
+Fectch
+
 ## Run rake tast
 
 `gen_vocab`
@@ -15,7 +18,7 @@ Use Oregon Digital Git Best Practices.
 Rake task loads vocabularies
 
 ## Add / Modify class
-[Oregon Digital vocabularies](https://github.com/OregonDigital/oregondigital/tree/master/lib/oregon_digital/vocabularies)
+[Oregon Digital Controlled Vocabularies](https://github.com/OregonDigital/oregondigital/tree/master/lib/oregon_digital/controlled_vocabularies)
 
 ## Add to class to model
 
