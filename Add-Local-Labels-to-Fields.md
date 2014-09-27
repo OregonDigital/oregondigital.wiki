@@ -1,0 +1,1 @@
+[Local Field Labels](https://github.com/OregonDigital/oregondigital/blob/master/config/locales/oregondigital.en.yml)
