@@ -12,7 +12,7 @@ When `strict => true`, a local copy is generated.
 
 Fetch
 
-## Run rake tast
+## Run rake task
 
 `gen_vocab`
 
