@@ -6,3 +6,6 @@ OregonDigital has a standard OAI interface which currently only supports oai-dc.
 ## Configuration
 
 Configuration for OD's OAI interface can be found in app.yml, which is used by https://github.com/OregonDigital/oregondigital/blob/master/lib/oregon_digital/oai/provider.rb.
+
+##Mapping OAI terms in OregonDigital
+https://github.com/OregonDigital/oregondigital/blob/master/lib/oregon_digital/oai/concern.rb
