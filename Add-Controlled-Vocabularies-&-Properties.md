@@ -21,6 +21,9 @@ Rake task loads vocabularies
 ## Add / Modify class
 [Oregon Digital Controlled Vocabularies](https://github.com/OregonDigital/oregondigital/tree/master/lib/oregon_digital/controlled_vocabularies)
 
+[Oregon Digital Predicate Vocabularies]
+(https://github.com/OregonDigital/oregondigital/blob/master/lib/oregon_digital/vocabularies/)
+
 ## Add to class to model
 
 Create a branch
