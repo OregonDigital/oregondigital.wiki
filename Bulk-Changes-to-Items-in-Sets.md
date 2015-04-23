@@ -18,3 +18,16 @@ puts "Local Collection: #{collection}"
 bb.save!
 end
 ```
+
+### Add Additional Set
+Used to add items in OSU Yearbooks set to OSU Historical Publications set as well.
+
+```ruby
+hp = GenericCollection.find(:pid => 'oregondigital:osu-historical-publications').first
+
+ActiveFedora::SolrService.query("desc_metadata__set_sim:#{RSolr.escape("http://oregondigital.org/resource/oregondigital:osu-yearbooks")}", :fl => "id", :rows => 100000).map{|x| x["id"]}.each do |pid|
+c1 = Document.find(:pid => pid).first
+c1.set << hp
+c1.save!
+end
+```
