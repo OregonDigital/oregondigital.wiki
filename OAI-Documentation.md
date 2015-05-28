@@ -1,7 +1,7 @@
 ## Accessing OAI
 OregonDigital has a standard OAI interface which currently only supports oai-dc. It can be accessed at /oai with standard verbs. Example URLs:
-* ``` http://oregondigital.library.oregonstate.edu/oai?verb=ListRecords&metadataPrefix=oai_dc ```
-* ``` http://oregondigital.library.oregonstate.edu/oai?verb=Identify ```
+* ``` http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_dc ```
+* ``` http://oregondigital.org/oai?verb=Identify ```
 
 ## Configuration
 
