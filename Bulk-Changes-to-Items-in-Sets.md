@@ -26,7 +26,7 @@ Used to add items in OSU Yearbooks set to OSU Historical Publications set as wel
 hp = GenericCollection.find(:pid => 'oregondigital:osu-historical-publications').first
 
 ActiveFedora::SolrService.query("desc_metadata__set_sim:#{RSolr.escape("http://oregondigital.org/resource/oregondigital:osu-yearbooks")}", :fl => "id", :rows => 100000).map{|x| x["id"]}.each do |pid|
-c1 = Document.find(:pid => pid).first
+c1 = Image.find(:pid => pid).first || Document.find(:pid => pid).first || Audio.find(:pid => pid).first || Video.find(:pid => pid).first || GenericAsset.find(:pid => pid).first
 c1.set << hp
 c1.save!
 end
