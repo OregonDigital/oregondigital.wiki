@@ -21,7 +21,7 @@ bb.save!
 end
 ```
 
-### Add Additional Set
+### Add items in Set to Additional Set
 Used to add items in OSU Yearbooks set to OSU Historical Publications set as well.
 
 ```ruby
@@ -67,6 +67,7 @@ end
 
 ### Fix worktypes, change strings to URIS, for Gifford items
 
+```ruby
 ActiveFedora::SolrService.query("desc_metadata__set_sim:#{RSolr.escape("http://oregondigital.org/resource/oregondigital:gifford")}", :fl => "id", :rows => 100000).map{|x| x["id"]}.each do |pid|
 item = Image.find(:pid => pid).first || Document.find(:pid => pid).first || Audio.find(:pid => pid).first || GenericAsset.find(:pid => pid).first
 
