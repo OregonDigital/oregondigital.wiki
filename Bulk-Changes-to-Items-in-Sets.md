@@ -1,5 +1,7 @@
 Bulk changes to Oregon Digital items are possible from the Rails Console. This page is to provide examples of what's been done and help inform future cleanup work.
 
+**For test runs**: Comment out the save, add puts statements showing result, change 'rows' value to 10 or 1, then check those items.
+
 ### Change isPartOf with old URIs to localCollectionName with correct URIs for Baseball items
 
 ```ruby
