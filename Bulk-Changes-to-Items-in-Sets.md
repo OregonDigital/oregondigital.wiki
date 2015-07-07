@@ -4,6 +4,8 @@ Bulk changes to Oregon Digital items are possible from the Rails Console. This p
 
 ### Pull out list of Location values that are text strings, not URIs, for Gifford items
 ```ruby
+locations = []
+
 ActiveFedora::SolrService.query("desc_metadata__set_sim:#{RSolr.escape("http://oregondigital.org/resource/oregondigital:gifford")}", :fl => "id", :rows => 100000).map{|x| x["id"]}.each do |pid|
 item = Image.find(:pid => pid).first || Document.find(:pid => pid).first || Audio.find(:pid => pid).first || GenericAsset.find(:pid => pid).first
 
