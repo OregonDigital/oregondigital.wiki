@@ -2,6 +2,34 @@ Bulk changes to Oregon Digital items are possible from the Rails Console. This p
 
 **For test runs**: Comment out the save, add puts statements showing result, change 'rows' value to 10 or 1, then check those items.
 
+### Pull out list of Location values that are text strings, not URIs, for Gifford items
+```ruby
+ActiveFedora::SolrService.query("desc_metadata__set_sim:#{RSolr.escape("http://oregondigital.org/resource/oregondigital:gifford")}", :fl => "id", :rows => 100000).map{|x| x["id"]}.each do |pid|
+item = Image.find(:pid => pid).first || Document.find(:pid => pid).first || Audio.find(:pid => pid).first || GenericAsset.find(:pid => pid).first
+
+next if item.descMetadata.location.nil?
+
+if item.descMetadata.location.kind_of?(String) 
+  locations << item.descMetadata.location
+  puts item.descMetadata.location
+else
+  item.descMetadata.location.each do |lo|
+    next if lo.nil?
+    # skip if URI
+    next if lo.to_s.start_with?("default")
+    next if lo.to_s.include?("http")
+    locations << lo
+    puts lo
+  end
+end
+
+end
+
+locations.sort.each do |lo|
+puts lo
+end
+```
+
 ### Change isPartOf with old URIs to localCollectionName with correct URIs for Baseball items
 
 ```ruby
