@@ -20,7 +20,18 @@ Now add an institutional affiliation to the collection.  Currently, institutions
 => #<OregonDigital::ControlledVocabularies::Organization:0x7135d2e(default)>
 [5] pry(main)> col.institution = uo
 => #<OregonDigital::ControlledVocabularies::Organization:0x7135d2e(default)>
+[6] pry(main)> col.save!
+=> true
 ```
+
+Once the Digital Collection is ready to be public, ideally with some items and Set Page(s) in place, review:
+
+```ruby
+[7] pry(main)> col.review!
+=> true
+```
+
+It should now be live on the Digital Collections A-Z List.
 
 ## Custom Set Pages
 
