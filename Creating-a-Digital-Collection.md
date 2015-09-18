@@ -51,3 +51,11 @@ Images, Javascript and stylesheets are stored in type-specific folders under `/a
 Rails view pages and partials are stored under `/content`. index.html.erb will render at **/sets/[set_name]**  Other pages, such as Related: related.html.erb will render at **/sets/page/related**
 
 Multiple pages under one set can be created, but do not show up in any menu unless directly added. A list of links to available pages can be stored in the partial: `_additional_links.html.erb` If this file exists for a given set it will be automatically displayed. External links can also be included here.
+
+## Adding the Collection and Set Pages
+
+Collections appear on the A-Z List once the collection is marked as reviewed. This is done on the command line:
+
+```ruby
+???
+```
