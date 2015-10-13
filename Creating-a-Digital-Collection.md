@@ -1,7 +1,5 @@
 # How to Create a New Collection in Oregon Digital
 
-**This is a work in progress!**
-
 Start with the console (`rails c`):
 
 ```ruby
@@ -13,10 +11,14 @@ Start with the console (`rails c`):
 => true
 ```
 
-Now add an institutional affiliation to the collection.  Currently, institutions are "Oregon_State_University" and "University_of_Oregon". These are DBpedia terms (see: OregonDigital::ControlledVocabularies::Organization).
+Now add an institutional affiliation to the collection. Use the URIs:
+* Oregon State University: http://dbpedia.org/resource/Oregon_State_University
+* University of Oregon: http://dbpedia.org/resource/University_of_Oregon
+
+These are from DBpedia (see: OregonDigital::ControlledVocabularies::Organization).
 
 ```ruby
-[4] pry(main)> uo = OregonDigital::ControlledVocabularies::Organization.new("University_of_Oregon")
+[4] pry(main)> uo = OregonDigital::ControlledVocabularies::Organization.new("http://dbpedia.org/resource/University_of_Oregon")
 => #<OregonDigital::ControlledVocabularies::Organization:0x7135d2e(default)>
 [5] pry(main)> col.institution = uo
 => #<OregonDigital::ControlledVocabularies::Organization:0x7135d2e(default)>
