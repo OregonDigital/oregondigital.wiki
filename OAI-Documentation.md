@@ -1,16 +1,28 @@
 ## Accessing OAI
 OregonDigital has a standard OAI interface which currently only supports oai-dc. It can be accessed at /oai with standard verbs. Example URLs:
-* ``` http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_dc ```
-* http://oregondigital.org/oai?verb=Identify
-* http://oregondigital.org/oai?verb=ListSets
-* http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_dc&set=oregondigital:osu-yearbooks
+* Identify: http://oregondigital.org/oai?verb=Identify
+* ListRecords: ``` http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_dc ```
+* ListSets: http://oregondigital.org/oai?verb=ListSets
+* ListIdentifiers: ```http://oregondigital.org/oai?verb=ListIdentifiers&metadataPrefix=oai_dc```
+* ListRecords + Set: http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_dc&set=oregondigital:osu-yearbooks
 
 ## Configuration
 
 Configuration for OD's OAI interface can be found in app.yml, which is used by https://github.com/OregonDigital/oregondigital/blob/master/lib/oregon_digital/oai/provider.rb.
 
-##Mapping OAI terms in OregonDigital
+The Ruby-OAI gem is used: https://github.com/code4lib/ruby-oai
+
+## Mapping OAI terms in OregonDigital
 https://github.com/OregonDigital/oregondigital/blob/master/lib/oregon_digital/oai/concern.rb
 
-## OAI Request Examples
-http://memory.loc.gov/ammem/oamh/oai_request.html
+## Considerations
+* OAI requests need to retrieve information from Solr, not Fedora, to provide timely responses.
+* Labels should be displayed instead of URIs. 
+* Restricted Items should not be included.
+* Each part of a compound object is returned as an individual item. 
+
+
+## Other Information
+
+* Mountain West Digital Library: Instructions for Setting up new OAI Hubs: http://mwdl.org/getinvolved/repository_setup.php
+* OAI Request Examples: http://memory.loc.gov/ammem/oamh/oai_request.html
