@@ -1,10 +1,10 @@
 ## Accessing OAI
-OregonDigital has a standard OAI interface which currently only supports oai-dc. It can be accessed at /oai with standard verbs. Example URLs:
+OregonDigital has a standard OAI interface which supports Dublin Core (oai_dc) and Qualified Dublin Core (oai_qdc). It can be accessed at /oai with standard verbs. Example URLs:
 * Identify: http://oregondigital.org/oai?verb=Identify
-* ListRecords: http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_dc
+* ListRecords: http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_dc or http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_qdc
 * ListSets: http://oregondigital.org/oai?verb=ListSets
-* ListIdentifiers: http://oregondigital.org/oai?verb=ListIdentifiers&metadataPrefix=oai_dc
-* ListRecords + Set: http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_dc&set=oregondigital:osu-yearbooks
+* ListIdentifiers: http://oregondigital.org/oai?verb=ListIdentifiers&metadataPrefix=oai_dc or http://oregondigital.org/oai?verb=ListIdentifiers&metadataPrefix=oai_qdc
+* ListRecords + Set: http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_qdc&set=oregondigital:osu-yearbooks
 
 ## Configuration
 
