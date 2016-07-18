@@ -11,7 +11,7 @@ Start with the console (`rails c`):
 => true
 ```
 
-Now add an institutional affiliation to the colection. Use the URIs:
+Now add an institutional affiliation to the collection. Use the URIs:
 * Oregon State University: http://dbpedia.org/resource/Oregon_State_University
 * University of Oregon: http://dbpedia.org/resource/University_of_Oregon
 
