@@ -5,6 +5,7 @@ OregonDigital has a standard OAI interface which supports Dublin Core (oai_dc) a
 * ListSets: http://oregondigital.org/oai?verb=ListSets
 * ListIdentifiers: http://oregondigital.org/oai?verb=ListIdentifiers&metadataPrefix=oai_dc or http://oregondigital.org/oai?verb=ListIdentifiers&metadataPrefix=oai_qdc
 * ListRecords + Set: http://oregondigital.org/oai?verb=ListRecords&metadataPrefix=oai_qdc&set=oregondigital:osu-yearbooks
+* ListRecords with resumptionToken: http://oregondigital.org/oai?verb=ListRecords&resumptionToken=oai_qdc.s(oregondigital:osu-yearbooks):100
 
 ## Configuration
 
