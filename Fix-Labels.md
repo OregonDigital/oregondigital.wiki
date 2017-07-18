@@ -56,6 +56,6 @@ results.map{|x| x["id"]}.each do |pid|
 item = Image.find(:pid => pid).first || Document.find(:pid => pid).first || Audio.find(:pid => pid).first || GenericAsset.find(:pid => pid).first
 puts pid
 
-item.save! unless item.nil?
+item.update_index unless item.nil?
 end
 ```
