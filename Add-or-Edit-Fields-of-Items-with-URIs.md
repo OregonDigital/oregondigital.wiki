@@ -1,6 +1,6 @@
 ## Add Creators
 - Find Creators group on Ingest Form
-- In the first dropdown field, select the type, such as Creator, Photographer, Editor
+- In the first dropdown field, select the type, such as **Creator**, **Photographer**, **Editor**
 - Type in name to trigger autocomplete search of LCNAF, select from list if possible
 - OR Find existing record
   - LC Name Authority File: 
@@ -44,7 +44,7 @@
 
 ## Add Local Collection Name
 - Find the 'Sources' group on the Ingest Form
-- In the first dropdown field, select 'Local Collection Name'
+- In the first dropdown field, select **Local Collection Name**
 - Visit http://opaquenamespace.org and use the search, either by title or collection ID number.
 - Find URI. Example: `http://opaquenamespace.org/ns/localCollectionName/p_117`
 - Copy/paste the URI into the field
@@ -66,6 +66,6 @@
 - Items should already have a license, but you may want to change and either relax restrictions or add restrictions
 - To pick a different license, review licenses on http://oregondigital.org/copyright
 - Find the Rights group on Ingest Form
-- In the first dropdown field, select 'Rights'
+- In the first dropdown field, select **Rights**
 - Select the URI for the license. Example: `http://creativecommons.org/publicdomain/mark/1.0/`
 - Copy/paste the URI into the field
