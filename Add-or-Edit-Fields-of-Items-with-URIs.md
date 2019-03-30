@@ -67,5 +67,5 @@
 - To pick a different license, review licenses on http://oregondigital.org/copyright
 - Find the Rights group on Ingest Form
 - In the first dropdown field, select 'Rights'
-- Select the URI for the license. Example: http://creativecommons.org/publicdomain/mark/1.0/
+- Select the URI for the license. Example: `http://creativecommons.org/publicdomain/mark/1.0/`
 - Copy/paste the URI into the field
