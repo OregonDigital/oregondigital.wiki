@@ -19,14 +19,20 @@ From Rails console:
 Resque.enqueue(CreateDerivativesJob, pid)
 ```
 
+## TIFs Process
+
+1. TIF file extracted from 'content' datastream in Fedora, saved to `tmp/`
+1. `vips` is used to create a pyramidal TIF file, which is saved to `media/pyramidal-tiffs`
+
+
 ## PDFs Process
 
 1. PDF file extracted from 'content' datastream in Fedora, saved to `tmp/`
-1. Each page is extracted (using `docsplit`) and resized, saved to `media/document_pages`
+1. Each page is extracted (using `docsplit` with `graphicsmagick` and `ghostscript`) and resized, saved to `media/document_pages`
 1. Thumbnail is extracted from page 1 jpg file, saved to `/media/thumbnails`
 1. Each page is saved as external datastream reference on Fedora object
 1. Each page's height/width is scanned and saved for `leafMetadata` datastream on Fedora object
-1. hOCR is extracted from the PDF by `pdftotext`
+1. hOCR is extracted from the PDF by `pdftotext` and saved as external datastream on Fedora object
 ```bash
 pdftotext -enc UTF-8 '/usr/local/railsuser/tmp/workers/oregondigital:fx71d3855-content.020201214-55795-8mhtc5.pdf' 'document_pages/5/5/oregondigital-fx71d3855/ocr.html' -bbox
 ```
@@ -42,3 +48,8 @@ ffmpeg  -i "/usr/local/railsuser/tmp/workers/oregondigital:rn301143j-content.020
 
 ### Troubleshooting
 * If item show page displays video player but no thumbnail loads or no video plays, confirm the derivative video created successfully. There is no check that the file exists before trying to load the player.
+
+## Audio Process
+
+1. audio extracted from 'content' datastream in Fedora, saved to `tmp/`
+1. 
